@@ -1,0 +1,16 @@
+{
+  "name": "Понятная абляция",
+  "short_name": "Абляция",
+  "description": "Врач показывает родным, где узел щитовидной железы и как его лечат. Работает без интернета, снимки остаются на телефоне.",
+  "lang": "ru",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b141c",
+  "theme_color": "#0b141c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
