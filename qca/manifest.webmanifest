@@ -1,0 +1,22 @@
+{
+  "name": "QCA для врачей",
+  "short_name": "QCA",
+  "description": "Врач открывает запись с ангиографа, касается сужения и видит процент, диаметры и разброс. Работает без интернета, снимки остаются на телефоне.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0d10",
+  "theme_color": "#0a0d10",
+  "categories": ["medical"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "share_target": {
+    "action": "./share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "files": [{ "name": "files", "accept": ["application/dicom", "application/octet-stream", "application/zip", "application/x-7z-compressed", "image/*", ".dcm", ".zip", ".7z"] }] }
+  }
+}
